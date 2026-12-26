@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Butiquim Bistrô | Cafeteria e almoço em Juiz de Fora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Rubik:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#1b2030;--am:#f4b400;--ver:#c8372d;--azul:#2b4a8b;--creme:#fbf3e2;--tx:#241c16;--p:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Rubik,sans-serif;color:var(--tx);background:var(--creme);font-size:17px;line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Fredoka,sans-serif;font-weight:600;line-height:1.08}
+.friso{height:26px;background:repeating-linear-gradient(90deg,var(--am) 0 34px,var(--noite) 34px 68px)}
+.wrap{padding:64px var(--p);max-width:1120px;margin:0 auto}
+.btn{display:inline-block;background:var(--am);color:var(--noite);font-weight:500;padding:15px 26px;border-radius:6px;text-decoration:none;min-height:48px}
+.btn.sm{padding:12px 18px;font-size:15px;background:var(--noite);color:var(--creme)}
+.btn.ghost{background:transparent;color:var(--creme);border:2px solid var(--am)}
+.rot{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-bottom:12px}
+header.top{background:var(--noite);color:var(--creme)}
+.top .grid{display:grid;grid-template-columns:minmax(0,1fr);}
+.top .pic{aspect-ratio:4/4.4;overflow:hidden}.top .pic img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:36px var(--p) 56px}
+.top .rot{color:var(--am)}
+.top h1{font-size:clamp(40px,11vw,76px);margin-bottom:16px}
+.top h1 em{font-style:normal;color:var(--am)}
+.top p.l{max-width:34ch;margin-bottom:26px;color:#e7dfcf}
+.bt{display:flex;gap:12px;flex-wrap:wrap}
+.faixa{background:var(--am);color:var(--noite);padding:26px var(--p);text-align:center;font-family:Fredoka;font-weight:600;font-size:22px;line-height:1.3}
+.faixa b{font-size:44px;display:block}
+h2{font-size:clamp(32px,8vw,52px);margin-bottom:14px}
+.vit .rot{color:var(--ver)}
+.vit .sub{max-width:46ch;margin-bottom:34px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:8px 8px 0 var(--azul)}
+.card .pic{aspect-ratio:4/4.3;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.ct{padding:22px}.ct h3{font-size:27px;margin-bottom:8px}.ct p{margin-bottom:18px;color:#4b4036}
+.casa{background:var(--azul);color:var(--creme)}
+.casa .grid{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.casa .rot{color:var(--am)}
+.casa .pic img{width:100%;border-radius:8px}
+.casa p{margin-bottom:14px}
+.frase{background:var(--ver);color:var(--creme);padding:64px var(--p);text-align:center}
+.frase p{font-family:Fredoka;font-weight:600;font-size:clamp(28px,7vw,48px);line-height:1.15;max-width:20ch;margin:0 auto}
+.gal .rot{color:var(--azul)}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px}
+.gg .pic{aspect-ratio:1/1.25;overflow:hidden;border-radius:6px}.gg .pic img{width:100%;height:100%;object-fit:cover}
+.dep{background:var(--noite);color:var(--creme)}
+.dep .rot{color:var(--am)}
+blockquote{border-left:4px solid var(--am);padding:6px 0 6px 20px;margin-top:26px}
+blockquote p{font-size:18px;margin-bottom:10px}cite{font-style:normal;color:var(--am);font-weight:500}
+.ped{background:#fff}
+.ped .rot{color:var(--ver)}
+[data-pedido]{margin-top:24px;border:3px solid var(--noite);border-radius:10px;padding:24px;background:var(--creme)}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:20px}legend{font-family:Fredoka;font-weight:600;font-size:24px;margin-bottom:12px}
+[data-pedido] label:has(input[type=checkbox]){display:flex;align-items:center;padding:12px 16px;background:#fff;border:2px solid #d9cdb4;border-radius:8px}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--creme);border-color:var(--noite)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--azul);outline-offset:2px}
+[data-pedido] input[type=text]{border:2px solid #d9cdb4;border-radius:8px;padding:10px 14px;font-family:Rubik;margin:8px 0 18px}
+[data-msg]{background:#fff;border-left:4px solid var(--am);padding:14px;margin-bottom:18px;font-size:15px}
+.duv .rot{color:var(--azul)}
+details{border-bottom:2px solid #d9cdb4}summary{font-family:Fredoka;font-weight:600;font-size:21px;padding:14px 0}
+details p{padding:0 0 18px;max-width:56ch}
+.hor{background:var(--am);color:var(--noite)}
+.hor .rot{color:var(--noite)}
+.hor ul{list-style:none;padding:0;margin:20px 0 26px}.hor li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:2px solid rgba(27,32,48,.25)}
+.hor a.mapa{color:var(--noite);font-weight:500}
+footer{background:var(--noite);color:#cfc6b4;padding:36px var(--p) 110px;text-align:center;font-size:14px}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.fix.on{transform:none}
+@media(min-width:900px){
+.top .grid{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:640px}.top .pic{aspect-ratio:auto;order:2}.top .tx{align-self:center;padding:60px 56px 60px max(40px,calc((100vw - 1120px)/2))}
+.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.casa .grid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}
+.gg{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fix{display:none}footer{padding-bottom:36px}
+.dd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+}
+</style></head><body>
+<div class="friso"></div>
+<header class="top"><div class="grid"><div class="pic" data-entra="foto"><img src="img/hero.jpg" alt="Fatia de torta com calda de doce de leite e farofa crocante" width="1200" height="1000"></div>
+<div class="tx"><p class="rot" data-abre="0">Juiz de Fora · Passos</p><h1 data-abre="1">Butiquim <em>Bistrô</em></h1>
+<p class="l" data-abre="2">Almoço de prato cheio, cappuccino e sobremesa no pote, na Rua Dom Silvério, 107.</p>
+<div class="bt" data-abre="3"><a data-btn class="btn" href="https://wa.me/5532991376570?text=Oi%2C%20Butiquim%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn ghost" href="#cardapio">Ver os pratos</a></div></div></div></header>
+<div class="faixa"><b>4,8</b>nota no Google, com 731 avaliações</div>
+<section class="vit" id="cardapio"><div class="wrap"><p class="rot">Da casa</p><h2>O que sai da cozinha</h2><p class="sub">Toque em pedir e a mensagem já vai pronta para o WhatsApp. Valores e o que tem hoje, a casa responde na conversa.</p>
+<div class="cards"><article class="card" data-entra="sobe"><div class="pic"><img src="img/exec1.jpg" alt="Prato executivo com purê" loading="lazy"></div><div class="ct"><h3>Prato executivo com purê</h3><p>Carne com purê e molho, prato de almoço da casa.</p><a data-btn class="btn sm" href="https://wa.me/5532991376570?text=Oi%2C%20Butiquim%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Prato%20executivo%20com%20pur%C3%AA.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="sobe"><div class="pic"><img src="img/exec2.jpg" alt="Prato com ovo, arroz e fritas" loading="lazy"></div><div class="ct"><h3>Prato com ovo, arroz e fritas</h3><p>Ovo frito, arroz e fritas no mesmo prato.</p><a data-btn class="btn sm" href="https://wa.me/5532991376570?text=Oi%2C%20Butiquim%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Prato%20com%20ovo%2C%20arroz%20e%20fritas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="sobe"><div class="pic"><img src="img/exec3.jpg" alt="Prato com molho e fritas" loading="lazy"></div><div class="ct"><h3>Prato com molho e fritas</h3><p>Prato com molho, fritas e arroz branco à parte.</p><a data-btn class="btn sm" href="https://wa.me/5532991376570?text=Oi%2C%20Butiquim%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Prato%20com%20molho%20e%20fritas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="sobe"><div class="pic"><img src="img/salada.jpg" alt="Salada com fritas" loading="lazy"></div><div class="ct"><h3>Salada com fritas</h3><p>Salada de folhas com tomate, ao lado de um prato com fritas.</p><a data-btn class="btn sm" href="https://wa.me/5532991376570?text=Oi%2C%20Butiquim%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Salada%20com%20fritas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="sobe"><div class="pic"><img src="img/capp.jpg" alt="Cappuccino" loading="lazy"></div><div class="ct"><h3>Cappuccino</h3><p>Servido com arte na espuma e um biscoitinho no pires.</p><a data-btn class="btn sm" href="https://wa.me/5532991376570?text=Oi%2C%20Butiquim%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Cappuccino.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="sobe"><div class="pic"><img src="img/pote.jpg" alt="Sobremesa no pote" loading="lazy"></div><div class="ct"><h3>Sobremesa no pote</h3><p>No pote da casa, com a marca Butiquim Bistrô.</p><a data-btn class="btn sm" href="https://wa.me/5532991376570?text=Oi%2C%20Butiquim%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Sobremesa%20no%20pote.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></div></section>
+<div class="friso"></div>
+<section class="casa"><div class="wrap"><div class="grid"><div><p class="rot">A casa</p><h2>O toldo listrado da R. Dom Silvério</h2><p>Toldo listrado, vitrine de vidro e o logo amarelo na parede. É só procurar o número 107, no bairro Passos.</p><p>Quem passou por lá comenta o atendimento e o clima aconchegante da casa.</p><a data-btn class="btn" href="#horario">Ver horário</a></div>
+<div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada do Butiquim Bistrô com toldo listrado" loading="lazy" width="1200" height="675"></div></div></div></div></section>
+<section class="frase"><p data-palavras>Almoço, café e doce no mesmo lugar.</p></section>
+<section class="gal"><div class="wrap"><p class="rot">Detalhes</p><h2>Mais de perto</h2><div class="gg"><div class="g1" data-entra="foto"><div class="pic"><img src="img/g1.jpg" alt="" loading="lazy"></div></div><div class="g2" data-entra="foto"><div class="pic"><img src="img/g2.jpg" alt="" loading="lazy"></div></div><div class="g3" data-entra="foto"><div class="pic"><img src="img/g3.jpg" alt="" loading="lazy"></div></div><div class="g4" data-entra="foto"><div class="pic"><img src="img/g4.jpg" alt="" loading="lazy"></div></div><div class="g5" data-entra="foto"><div class="pic"><img src="img/g5.jpg" alt="" loading="lazy"></div></div><div class="g6" data-entra="foto"><div class="pic"><img src="img/g6.jpg" alt="" loading="lazy"></div></div></div></div></section>
+<section class="dep"><div class="wrap"><p class="rot">No Google</p><h2>Quem deu 5 estrelas</h2><blockquote><p>O lugar é super aconchegante, funcionários muito atenciosos e a comida é uma delícia! Gostamos de tudo o que experimentamos no café colonial, super indico!</p><cite>Bianca P., no Google</cite></blockquote><blockquote><p>Simplesmente tudo perfeito e maravilhoso! Desde o atendimento super atencioso até a comida, que estava impecável em cada detalhe. Um lugar que entrega tudo de tudo,  sabor, capricho e um clima incrível. Com certeza voltaremos mais vezes e recomendamos de olhos fechados!</p><cite>Roberta A., no Google</cite></blockquote><blockquote><p>Simplesmente maravilhosa ,combo delicioso e super bem servido,ambiente aconchegante e atendentes super simpáticos e atenciosos.</p><cite>Nauana A., no Google</cite></blockquote><blockquote><p>Maravilhosa! É a segunda vez que eu venho!! Recomendo!! Comida boa e bom atendimento</p><cite>Sabrina A., no Google</cite></blockquote></div></section>
+<section class="ped"><div class="wrap"><p class="rot">Seu pedido</p><h2>Monte o pedido</h2><p>Marque o que quer e a gente escreve a mensagem para você.</p>
+<form data-pedido="5532991376570" data-oi="Oi, Butiquim Bistrô! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Prato executivo" checked>Prato executivo</label><label><input type="checkbox" value="Prato com ovo e fritas">Prato com ovo e fritas</label><label><input type="checkbox" value="Salada com fritas">Salada com fritas</label><label><input type="checkbox" value="Cappuccino">Cappuccino</label><label><input type="checkbox" value="Torta">Torta</label><label><input type="checkbox" value="Sobremesa no pote">Sobremesa no pote</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Butiquim Bistrô! Vim pelo site e quero pedir: Prato executivo. O que tem hoje e qual o valor?</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5532991376570" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="wrap"><p class="rot">Dúvidas</p><h2>Antes de pedir</h2><div class="dd">
+<details><summary>Como faço o pedido?</summary><p>Marque os itens no monte o pedido e envie no WhatsApp, ou toque em Pedir em qualquer prato.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a casa passa na conversa do WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Terça a sexta, das 10h às 20h. Sábado, das 8h às 20h. Domingo, das 8h às 15h. Fechado na segunda.</p></details>
+<details><summary>Onde fica?</summary><p>Rua Dom Silvério, 107, Passos, Juiz de Fora (MG).</p></details>
+<details><summary>Aceitam animais?</summary><p>Um cliente contou no Google que a casa é pet friendly.</p></details></div></div></section>
+<section class="hor" id="horario"><div class="wrap"><p class="rot">Horário e endereço</p><h2>Venha tomar um café</h2><ul><li><span>Segunda</span><b>Fechado</b></li><li><span>Terça a sexta</span><b>10h às 20h</b></li><li><span>Sábado</span><b>8h às 20h</b></li><li><span>Domingo</span><b>8h às 15h</b></li></ul><p>R. Dom Silvério, 107 · Passos · Juiz de Fora (MG)<br>WhatsApp (32) 99137-6570</p><p style="margin-top:14px"><a class="mapa" href="https://maps.google.com/?cid=11706880789146370573" target="_blank" rel="noopener">Abrir no Google Maps</a></p></div></section>
+<footer>Butiquim Bistrô · Juiz de Fora</footer>
+<a data-btn class="btn fix" id="fix" href="https://wa.me/5532991376570?text=Oi%2C%20Butiquim%20Bistr%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
